@@ -1,8 +1,8 @@
 # Michele Santos
 
-### Analista de QA · UX/UI
+### QA Analyst · UX/UI
 
-Sou técnica em Desenvolvimento de Sistemas (Etec São Mateus) e curso BC&T na Federal do ABC, rumo à Ciência da Computação. Hoje trabalho com qualidade de software na Global Hitss.
+I have a technical degree in Systems Development (Etec São Mateus) and I'm currently studying Science and Technology at the Federal University of ABC (UFABC), aiming for Computer Science. Today I work in software quality at Global Hitss.
 
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=white)
@@ -14,26 +14,27 @@ Sou técnica em Desenvolvimento de Sistemas (Etec São Mateus) e curso BC&T na F
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791)
+![REST API](https://img.shields.io/badge/REST_API-0B6BCB)
 
 ---
 
-## Experiência
+## Experience
 
-**Analista de QA · Global Hitss** (nov. 2025 – atual)
-- Análise de erros em produção em sistemas de um cliente de telecom
-- Testes funcionais, de API, integrados, regressivos, sanity e de certificação
-- Cenários, caderno de testes, evidências e documentação
+**QA Analyst · Global Hitss** (Nov 2025 – present)
+- Analysis of production issues in a telecom client's systems
+- Functional, API, integration, regression, sanity and certification testing
+- Test scenarios, test case documentation and evidence
 
-**Estagiária · Stigma System**
-- Testes, desenvolvimento web e automação
+**Intern · Stigma System**
+- Testing, web development and automation
 
 **Growth Partner · Refer**
-- Prospecção de candidatos
+- Candidate outreach
 
-## Projeto em destaque
+## Featured project
 
-**[Azurion](https://github.com/michelesantusss-blip/azurion)** · protótipo de um app de estudo personalizado, da ideia à interface no Figma.
+**[Azurion](https://github.com/michelesantusss-blip/azurion)** · a personalized study app prototype, from idea to interface in Figma.
 
-## Contato
+## Contact
 
 📫 michelesantusss@gmail.com
