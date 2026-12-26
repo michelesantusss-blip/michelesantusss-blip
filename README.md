@@ -1,4 +1,4 @@
-# Michele Santos
+# Michele Santos Ventura
 
 ### QA Analyst · UX/UI
 
